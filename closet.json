@@ -1,5 +1,5 @@
 {
-"v": "00c2d425",
+"v": "64189320",
 "items": [
   "super-puff-long|Long puffer|Super World|puffer|#1f1f22",
   "slouch-black|Black wool coat|Babaton|coat|#35353a",
@@ -18,6 +18,8 @@
   "uq-crew-lblue|Pale blue knit|Uniqlo|knit|#c4d2e5",
   "uq-crew-dgrey|Grey cashmere|Uniqlo|knit|#48494d",
   "uq-v-black|Cashmere V-neck|Uniqlo|vneck|#212124",
+  "rl-v-navy|Navy V-neck|Ralph Lauren|vneck|#20283f",
+  "rl-v-white|White V-neck|Ralph Lauren|vneck|#f6f5f2",
   "roots-beaver-v|Navy sweatshirt|Roots|vneck|#20273a",
   "rl-cable-cream|Cream cable knit|Ralph Lauren|cable|#e3e1d5",
   "rl-cable-navy|Navy cable knit|Ralph Lauren|cable|#232a46",
@@ -33,6 +35,8 @@
   "acne-cardi-cream|Cream cardigan|Acne Studios|cardi|#e6e4dc",
   "golightly-black|Black cardigan|Aritzia|cardi|#222228",
   "meraki-grey|Grey cardigan|Babaton|cardi|#63636a",
+  "rl-mesh-black|Black mesh cardi|Ralph Lauren|cardi|#1e1e20",
+  "rl-mesh-white|White mesh cardi|Ralph Lauren|cardi|#f6f5f2",
   "djerf-white|Oversized shirt|Djerf Avenue|shirt|#f4f5f8",
   "djerf-stripe|Blue stripe shirt|Djerf Avenue|shirt|#b9cdee",
   "ck-poplin|Poplin shirt|Calvin Klein|shirt|#fafafa",
@@ -228,7 +232,15 @@
   "c|-40|12|slo-turtle-black row-white loafers-black verafied-cafe-cheetah",
   "c|-40|14|roots-beaver-v slo-jean-white veja-beige longchamp-tote",
   "c|-40|14|roots-beaver-v row-blue veja-beige monos-metro",
-  "w|-40|13|uq-crew-dgrey wide-pant-black loafers-black monos-metro"
+  "w|-40|13|uq-crew-dgrey wide-pant-black loafers-black monos-metro",
+  "w|9|19|rl-mesh-black wide-pant-cream loafers-black row-90s-black",
+  "c|9|19|rl-mesh-black row-white veja-black loewe-edge",
+  "w|9|19|rl-mesh-white wide-pant-black pointed-boots loewe-fold",
+  "c|9|19|rl-mesh-white row-blue loafers-black loewe-hammock",
+  "w|-10|14|rl-v-navy wide-pant-cream loafers-black row-90s-white",
+  "c|-10|14|rl-v-navy slo-jean-light veja-beige loewe-hammock",
+  "w|-10|14|rl-v-white effortless-pant-birch pointed-boots row-90s-white",
+  "c|-10|14|rl-v-white slo-jean-tab loafers-black loewe-edge"
 ],
 "coats": [
   "wce|-40|-15|any|super-puff-long",
