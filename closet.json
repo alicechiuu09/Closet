@@ -1,5 +1,5 @@
 {
-"v": "64189320",
+"v": "63d79f87",
 "items": [
   "super-puff-long|Long puffer|Super World|puffer|#1f1f22",
   "slouch-black|Black wool coat|Babaton|coat|#35353a",
@@ -8,6 +8,7 @@
   "dome-puffer|Dome puffer|Babaton|short|#1f1f22",
   "doe-trench|Beige trench|Studio Doe|coat|#cdb998",
   "ader-leather|Leather jacket|Ader Error|leather|#1b1c21",
+  "doe-leather|Faux leather|Studio Doe|leather|#1d1f23",
   "tenet-jacket|Tenet jacket|Aritzia|short|#d3cec5",
   "slo-turtle-black|Merino turtleneck|SLO|roll|#101010",
   "jcrew-roll-ivory|Ivory rollneck|J.Crew|roll|#f0e8d8",
@@ -33,6 +34,7 @@
   "oak-black|Off-shoulder knit|OAK + FORT|off|#1f1f22",
   "oak-asphalt|Asphalt knit|OAK + FORT|off|#3a4656",
   "acne-cardi-cream|Cream cardigan|Acne Studios|cardi|#e6e4dc",
+  "essential-london-blue|Pale blue cardi|Aritzia|cardi|#dae2e7",
   "golightly-black|Black cardigan|Aritzia|cardi|#222228",
   "meraki-grey|Grey cardigan|Babaton|cardi|#63636a",
   "rl-mesh-black|Black mesh cardi|Ralph Lauren|cardi|#1e1e20",
@@ -240,7 +242,10 @@
   "w|-10|14|rl-v-navy wide-pant-cream loafers-black row-90s-white",
   "c|-10|14|rl-v-navy slo-jean-light veja-beige loewe-hammock",
   "w|-10|14|rl-v-white effortless-pant-birch pointed-boots row-90s-white",
-  "c|-10|14|rl-v-white slo-jean-tab loafers-black loewe-edge"
+  "c|-10|14|rl-v-white slo-jean-tab loafers-black loewe-edge",
+  "w|4|18|essential-london-blue wide-pant-black loafers-black loewe-fold",
+  "w|4|18|essential-london-blue wide-pant-cream pointed-boots row-90s-white",
+  "c|4|18|essential-london-blue slo-jean-white veja-beige loewe-hammock"
 ],
 "coats": [
   "wce|-40|-15|any|super-puff-long",
@@ -251,8 +256,10 @@
   "wc|-15|6|dry|slouch-herringbone",
   "wce|6|13|any|doe-trench",
   "wce|6|13|dry|ader-leather",
+  "wce|6|13|dry|doe-leather",
   "wce|13|17|dry|tenet-jacket",
   "wce|13|17|dry|ader-leather",
+  "wce|13|17|dry|doe-leather",
   "wce|13|17|any|doe-trench",
   "wce|17|22|wet|doe-trench",
   "a|-12|2|any|dome-puffer",
